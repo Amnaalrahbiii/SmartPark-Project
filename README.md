@@ -1,24 +1,17 @@
-# SmartPark - Smart Parking Management System
+# smartpark
 
-## Project Description
-SmartPark is a Flutter-based parking management application developed as a university mini project. The system helps users manage parking bookings through a simple and user-friendly interface.
+Car Parking Management System
 
-## Main Features
-- User Registration and Login
-- Create Parking Bookings
-- View Booking Reports
-- Update and Delete Bookings
-- Calculate Booking Details
-- Firebase Authentication and Cloud Firestore Database
+## Getting Started
 
-## Technologies Used
-- Flutter
-- Dart
-- Firebase Authentication
-- Cloud Firestore
-- Android Studio
+This project is a starting point for a Flutter application.
 
-## Project Link
-[SmartPark GitHub Repository](https://github.com/Amnaalrahbiii/SmartPark-Project)
+A few resources to get you started if this is your first Flutter project:
 
-Developed as part of a university mini project.
+- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
